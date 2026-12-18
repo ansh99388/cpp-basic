@@ -1,23 +1,15 @@
 #include<iostream>
 using namespace std;
-int main (){
-    int n; cin >> n;
 
-    int slast = 0;
-    int flast = 1;
-    int next;
-
-    if(n >= 0){
-        cout << slast << "";
+int main(){
+    int n,rev =0;
+    cout<<"enter the number: ";
+    cin>>n;
+    while(n>0){
+        int digit =n%10;
+        rev = rev*10 + digit;
+        n = n/10;
+       
     }
-    if ( n >= 1){
-        cout << false << "";
-        for(int i = 2 ; i <= n; i++){
-            next = flast + slast;
-            cout << next << "";
-            slast = flast;
-            flast = next;
-        }
-    }
-    return 0;
+     cout<<"rev = "<<rev<<endl;
 }
